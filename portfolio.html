@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Andaman Web Studio</title>
+    <meta name="description" content="Explore our portfolio of successful digital marketing projects and web development work. See how we've helped businesses grow online.">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="container">
+                <div class="nav-brand">
+                    <!-- <img src="assets/images/logo.svg" alt="Andaman Web Studio - Digital Marketing Agency Port Blair" class="logo" style="display:none;"> -->
+                    <span class="logo-text" style="font-size:1rem;font-weight:700;color:#007bff;letter-spacing:1px;">Andaman Web Studio</span>
+                </div>
+                
+                <div class="nav-menu" id="nav-menu">
+                    <ul class="nav-list">
+                        <li><a href="index.html" class="nav-link">Home</a></li>
+                        <li class="dropdown">
+                            <a href="#services" class="nav-link">Services <i class="fas fa-chevron-down"></i></a>
+                            <div class="dropdown-menu">
+                                <a href="services/seo.html">SEO Services</a>
+                                <a href="services/ppc.html">PPC Management</a>
+                                <a href="services/social-media.html">Social Media Marketing</a>
+                                <a href="services/web-development.html">Web Development</a>
+                                <a href="services/content-marketing.html">Content Marketing</a>
+                                <a href="services/ecommerce.html">E-commerce Solutions</a>
+                            </div>
+                        </li>
+                        <li><a href="portfolio.html" class="nav-link active">Portfolio</a></li>
+                        <li><a href="about.html" class="nav-link">About</a></li>
+                        <li><a href="blog.html" class="nav-link">Blog</a></li>
+                        <li><a href="contact.html" class="nav-link">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="nav-actions">
+                    <a href="contact.html" class="btn btn-primary">Get Quote</a>
+                    <button class="mobile-menu-toggle" id="mobile-menu-toggle">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Portfolio Hero -->
+    <section class="portfolio-hero">
+        <div class="container">
+            <div class="portfolio-hero-content">
+                <div class="breadcrumb">
+                    <a href="index.html">Home</a>
+                    <span>/</span>
+                    <span>Portfolio</span>
+                </div>
+                <h1 class="portfolio-hero-title">Our Portfolio</h1>
+                <p class="portfolio-hero-description">
+                    Explore our collection of successful digital marketing campaigns and web development projects 
+                    that have helped businesses achieve remarkable growth and online success.
+                </p>
+                <div class="portfolio-stats">
+                    <div class="stat-item">
+                        <span class="stat-number">500+</span>
+                        <span class="stat-label">Projects Completed</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">50+</span>
+                        <span class="stat-label">Happy Clients</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">5+</span>
+                        <span class="stat-label">Years Experience</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">98%</span>
+                        <span class="stat-label">Success Rate</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Filter -->
+    <section class="portfolio-filter">
+        <div class="container">
+            <div class="filter-tabs">
+                <button class="filter-btn active" data-filter="all">All Projects</button>
+                <a href="services/seo.html" class="filter-btn" data-filter="seo">SEO</a>
+                <a href="services/ppc.html" class="filter-btn" data-filter="ppc">PPC</a>
+                <a href="services/social-media.html" class="filter-btn" data-filter="social-media">Social Media</a>
+                <a href="services/web-development.html" class="filter-btn" data-filter="web-dev">Web Development</a>
+                <a href="services/ecommerce.html" class="filter-btn" data-filter="ecommerce">E-commerce</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Grid -->
+    <section class="portfolio-grid">
+        <div class="container">
+            <div class="projects-grid">
+                <!-- SEO Project -->
+                <div class="project-card" data-category="seo">
+                    <div class="project-image">
+                        <img src="https://source.unsplash.com/600x400/?seo,marketing,ai" alt="Healthcare SEO Project">
+                        <div class="project-overlay">
+                            <div class="project-actions">
+                                <button class="view-project-btn" data-project="seo-1">
+                                    <i class="fas fa-eye"></i>
+                                </button>
+                                <a href="#" class="external-link">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-category">SEO</div>
+                        <h3 class="project-title">Healthcare Clinic SEO</h3>
+                        <p class="project-description">Increased organic traffic by 340% for a leading healthcare clinic in Port Blair</p>
+                        <div class="project-results">
+                            <span class="result-item">+340% Traffic</span>
+                            <span class="result-item">+250% Leads</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PPC Project -->
+                <div class="project-card" data-category="ppc">
+                    <div class="project-image">
+                        <img src="https://source.unsplash.com/600x400/?ppc,advertising,ai" alt="E-commerce PPC Campaign">
+                        <div class="project-overlay">
+                            <div class="project-actions">
+                                <button class="view-project-btn" data-project="ppc-1">
+                                    <i class="fas fa-eye"></i>
+                                </button>
+                                <a href="#" class="external-link">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-category">PPC</div>
+                        <h3 class="project-title">E-commerce Google Ads</h3>
+                        <p class="project-description">Generated ₹50L in revenue with a ROAS of 4.5x for an online fashion store</p>
+                        <div class="project-results">
+                            <span class="result-item">4.5x ROAS</span>
+                            <span class="result-item">₹50L Revenue</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Social Media Project -->
+                <div class="project-card" data-category="social-media">
+                    <div class="project-image">
+                        <img src="https://source.unsplash.com/600x400/?social,media,ai" alt="Restaurant Social Media">
+                        <div class="project-overlay">
+                            <div class="project-actions">
+                                <button class="view-project-btn" data-project="social-1">
+                                    <i class="fas fa-eye"></i>
+                                </button>
+                                <a href="#" class="external-link">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-category">Social Media</div>
+                        <h3 class="project-title">Restaurant Chain Campaign</h3>
+                        <p class="project-description">Built strong social presence with 275% follower growth for local restaurant chain</p>
+                        <div class="project-results">
+                            <span class="result-item">+275% Followers</span>
+                            <span class="result-item">+450% Engagement</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Web Development Project -->
+                <div class="project-card" data-category="web-dev">
+                    <div class="project-image">
+                        <img src="https://source.unsplash.com/600x400/?web,development,ai" alt="Corporate Website">
+                        <div class="project-overlay">
+                            <div class="project-actions">
+                                <button class="view-project-btn" data-project="web-1">
+                                    <i class="fas fa-eye"></i>
+                                </button>
+                                <a href="#" class="external-link">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-category">Web Development</div>
+                        <h3 class="project-title">Corporate Website Redesign</h3>
+                        <p class="project-description">Modern, responsive website with 60% improvement in conversion rates</p>
+                        <div class="project-results">
+                            <span class="result-item">+60% Conversions</span>
+                            <span class="result-item">40% Faster Load</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- E-commerce Project -->
+                <div class="project-card" data-category="ecommerce">
+                    <div class="project-image">
+                        <img src="https://source.unsplash.com/600x400/?ecommerce,store,ai" alt="Online Store">
+                        <div class="project-overlay">
+                            <div class="project-actions">
+                                <button class="view-project-btn" data-project="ecommerce-1">
+                                    <i class="fas fa-eye"></i>
+                                </button>
+                                <a href="#" class="external-link">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-category">E-commerce</div>
+                        <h3 class="project-title">Handicrafts Online Store</h3>
+                        <p class="project-description">Complete e-commerce solution for local artisans with payment gateway integration</p>
+                        <div class="project-results">
+                            <span class="result-item">200+ Products</span>
+                            <span class="result-item">₹10L+ Sales</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Additional SEO Project -->
+                <div class="project-card" data-category="seo">
+                    <div class="project-image">
+                        <img src="https://source.unsplash.com/600x400/?tourism,seo,ai" alt="Tourism SEO">
+                        <div class="project-overlay">
+                            <div class="project-actions">
+                                <button class="view-project-btn" data-project="seo-2">
+                                    <i class="fas fa-eye"></i>
+                                </button>
+                                <a href="#" class="external-link">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-category">SEO</div>
+                        <h3 class="project-title">Tourism Website SEO</h3>
+                        <p class="project-description">Ranked #1 for "Andaman tourism" and increased bookings by 180%</p>
+                        <div class="project-results">
+                            <span class="result-item">#1 Rankings</span>
+                            <span class="result-item">+180% Bookings</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Additional PPC Project -->
+                <div class="project-card" data-category="ppc">
+                    <div class="project-image">
+                        <img src="https://source.unsplash.com/600x400/?lead,ppc,ai" alt="Lead Generation Campaign">
+                        <div class="project-overlay">
+                            <div class="project-actions">
+                                <button class="view-project-btn" data-project="ppc-2">
+                                    <i class="fas fa-eye"></i>
+                                </button>
+                                <a href="#" class="external-link">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-category">PPC</div>
+                        <h3 class="project-title">B2B Lead Generation</h3>
+                        <p class="project-description">Generated 450+ qualified leads for IT services company with LinkedIn ads</p>
+                        <div class="project-results">
+                            <span class="result-item">450+ Leads</span>
+                            <span class="result-item">₹180 Cost/Lead</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Additional Web Dev Project -->
+                <div class="project-card" data-category="web-dev">
+                    <div class="project-image">
+                        <img src="https://source.unsplash.com/600x400/?education,web,ai" alt="Educational Platform">
+                        <div class="project-overlay">
+                            <div class="project-actions">
+                                <button class="view-project-btn" data-project="web-2">
+                                    <i class="fas fa-eye"></i>
+                                </button>
+                                <a href="#" class="external-link">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-category">Web Development</div>
+                        <h3 class="project-title">Educational Platform</h3>
+                        <p class="project-description">Custom learning management system for online courses and student management</p>
+                        <div class="project-results">
+                            <span class="result-item">500+ Students</span>
+                            <span class="result-item">50+ Courses</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Additional Social Media Project -->
+                <div class="project-card" data-category="social-media">
+                    <div class="project-image">
+                        <img src="https://source.unsplash.com/600x400/?fashion,social,media,ai" alt="Fashion Brand Social">
+                        <div class="project-overlay">
+                            <div class="project-actions">
+                                <button class="view-project-btn" data-project="social-2">
+                                    <i class="fas fa-eye"></i>
+                                </button>
+                                <a href="#" class="external-link">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-category">Social Media</div>
+                        <h3 class="project-title">Fashion Brand Campaign</h3>
+                        <p class="project-description">Instagram growth strategy that increased sales by 320% for fashion startup</p>
+                        <div class="project-results">
+                            <span class="result-item">+320% Sales</span>
+                            <span class="result-item">50K+ Followers</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Client Testimonials -->
+    <section class="portfolio-testimonials">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">What Our Clients Say</h2>
+                <p class="section-description">
+                    Hear from businesses that have achieved remarkable success with our digital marketing solutions
+                </p>
+            </div>
+
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <div class="testimonial-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p>"Andaman Web Studio transformed our online presence completely. Our website traffic increased by 340% and we're getting more qualified leads than ever before."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="https://source.unsplash.com/80x80/?business,man,portrait,ai"
+                             alt="Dr. Rajesh Kumar"
+                             onerror="this.onerror=null;this.src='https://ui-avatars.com/api/?name=Rajesh+Kumar&background=0D8ABC&color=fff&size=80';">
+                        <div class="author-info">
+                            <h4>Dr. Rajesh Kumar</h4>
+                            <span>Director, HealthCare Plus</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <div class="testimonial-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p>"The PPC campaigns delivered exceptional results. We achieved 4.5x ROAS and generated over ₹50 lakhs in revenue within 6 months."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="https://source.unsplash.com/80x80/?business,woman,portrait,ai" alt="Priya Sharma"
+                             onerror="this.onerror=null;this.src='https://ui-avatars.com/api/?name=Priya+Sharma&background=0D8ABC&color=fff&size=80';">
+                        <div class="author-info">
+                            <h4>Priya Sharma</h4>
+                            <span>Founder, Fashion Hub</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <div class="testimonial-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p>"Their social media strategy was brilliant. We gained 50,000 followers and increased sales by 320%. Highly recommend their services!"</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="https://source.unsplash.com/80x80/?startup,man,portrait,ai" alt="Amit Patel"
+     onerror="this.onerror=null;this.src='https://ui-avatars.com/api/?name=Amit+Patel&background=0D8ABC&color=fff&size=80';">
+                        <div class="author-info">
+                            <h4>Amit Patel</h4>
+                            <span>CEO, TechStart Solutions</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2 class="cta-title">Ready to Be Our Next Success Story?</h2>
+                <p class="cta-description">
+                    Join the growing list of businesses that have achieved remarkable growth with our digital marketing expertise.
+                </p>
+                <div class="cta-actions">
+                    <a href="contact.html" class="btn btn-white btn-large">Start Your Project</a>
+                    <a href="tel:+919876543210" class="btn btn-outline-white btn-large">Call Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-brand">
+                        <img src="assets/images/logo-white.svg" alt="Andaman Web Studio - Digital Marketing Agency Port Blair" class="footer-logo">
+                        <p>Your partner in digital growth and success.</p>
+                    </div>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="services/seo.html">SEO Services</a></li>
+                        <li><a href="services/ppc.html">PPC Management</a></li>
+                        <li><a href="services/social-media.html">Social Media Marketing</a></li>
+                        <li><a href="services/web-development.html">Web Development</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="portfolio.html">Portfolio</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <div class="contact-info">
+                        <p><i class="fas fa-map-marker-alt"></i> Port Blair, Andaman & Nicobar Islands</p>
+                        <p><i class="fas fa-phone"></i> +91 98765 43210</p>
+                        <p><i class="fas fa-envelope"></i> info@andamanwebstudio.in</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 Andaman Web Studio. All rights reserved.</p>
+                <div class="footer-links">
+                    <a href="privacy-policy.html">Privacy Policy</a>
+                    <a href="terms.html">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
